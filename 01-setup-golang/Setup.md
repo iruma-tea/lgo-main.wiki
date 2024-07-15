@@ -32,3 +32,12 @@ go mod tidy
 go build
 ./hello-world
 ```
+
+## 1.3.4. go install
+Goのプログラムは、コンパイルされたバイナリの実行形式が配布されている場合もあるが、   
+ソースが公開されていて、それを**go install**コマンドでインストールできる場合もある。
+
+```
+(ex)
+go install github.com/rakyll/hey@latest
+```
